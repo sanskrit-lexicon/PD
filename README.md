@@ -119,10 +119,6 @@ PDFs are image scans with a partial native text layer (Latin + italics; Devanāg
 
 Everything else lands by PR with a human merge — see [`docs/AGENTS.md`](docs/AGENTS.md).
 
-## About the dictionary
-
-See [`docs/about.md`](docs/about.md) and [`docs/aboutDictionary.md`](docs/aboutDictionary.md) (KoshaSHRI / Deccan College).
-
 ## Where the citation mass goes
 
 ![Where PD's citation mass goes — 398,359 siglum occurrences](docs/a68_fig5_citation_flow.svg)
@@ -131,10 +127,15 @@ All 398,359 siglum occurrences of the letter-*a* volumes split into primary-work
 (353,512 — 88.7 %), structural apparatus and secondary scholarship; of the primary mass, the
 118 works held by the Digital Corpus of Sanskrit (DCS-276) absorb 88,929 occurrences
 (25.2 %), leaving a 264,583-occurrence residue outside it. Deterministic render from the
-committed PD↔DCS crosswalk by the
+committed PD↔DCS crosswalk
+([`data/pd/`](https://github.com/sanskrit-lexicon/csl-atlas/tree/main/data/pd)) by the
 [csl-atlas figure builder](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/scripts/build_a68_figures.py)
-(cross-check gate over `data/pd/`); figure menu and verdicts in the
-[A68 visualisation catalogue](https://github.com/gasyoun/Uprava/blob/main/papers/A68/A68_VISUALISATION_CATALOGUE_30_2026-10-31.md).
+(cross-check gate over the same tables, abort on mismatch; figure package and review gallery in
+[`scripts/a68_figures/`](https://github.com/sanskrit-lexicon/csl-atlas/tree/main/scripts/a68_figures)).
+
+## About the dictionary
+
+See [`docs/about.md`](docs/about.md) and [`docs/aboutDictionary.md`](docs/aboutDictionary.md) (KoshaSHRI / Deccan College).
 
 ## Citation
 

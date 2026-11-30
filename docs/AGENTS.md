@@ -15,7 +15,7 @@ _Created: 13-09-2026 · Last updated: 17-10-2026_
 - Repo-level MCP: none carried (no `.mcp.json`).
 - Landing route: foreign owner `sanskrit-lexicon` → PR only, human merges
   (no auto-merge).
-- Census: tracked by [module-spread census v2](https://github.com/gasyoun/Uprava/blob/main/data/module_spread_census_v2.json)
-  (`mcp_config` marker, H4525).
+- Census: tracked in the internal module-spread census v2 (`data/module_spread_census_v2.json`,
+  ops monorepo — not public) (`mcp_config` marker, H4525).
 
 _Dr. Mārcis Gasūns_

@@ -1,4 +1,4 @@
-_Created: 31-07-2026 · Last updated: 05-11-2026_
+_Created: 31-07-2026 · Last updated: 30-11-2026_
 
 # Changelog
 
@@ -8,6 +8,20 @@ see `DECISIONS_ROOT_RESTRUCTURE_2026-10-31.md` alongside.)
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
+
+### Fixed
+- **No links into private repositories from this public repo** (30-11-2026, H7574): the
+  fig5 provenance row had pointed at the A68 visualisation catalogue in the private ops
+  monorepo (dead for every public reader, and a privacy leak of a private path). Repointed to
+  the public csl-atlas targets it derives from —
+  [`data/pd/`](https://github.com/sanskrit-lexicon/csl-atlas/tree/main/data/pd),
+  [`scripts/build_a68_figures.py`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/scripts/build_a68_figures.py)
+  and [`scripts/a68_figures/`](https://github.com/sanskrit-lexicon/csl-atlas/tree/main/scripts/a68_figures)
+  (builder + review gallery). Same class removed from [`../front_matter/ES.md`](../front_matter/ES.md)
+  (`PD_COMPOUND_RULE_17-10-2026.md` now cited by name, not by private URL) and
+  [`AGENTS.md`](AGENTS.md) (module-spread census, ops-monorepo path named as internal);
+  `parse_pd_frontmatter.py` fixed in the same change so the ES.md link cannot regrow.
+  Remaining outbound private links in this repo: **0**.
 
 ### Added
 - **`front_matter/AA.md` + `AA.tsv` — Additional Abbreviations (p. CXXVIII)** (10-11-2026,
@@ -72,7 +86,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   README section *Where the citation mass goes* — 398,359 siglum occurrences → primary /
   structural / secondary → 118 DCS-covered works (88,929; 25.2 % of primary) vs residue
   (264,583). Deterministic render from the csl-atlas builder (cross-check gate), stage
-  labels per the MG pass-3 review (H7560).
+  labels per the MG pass-3 review (H7560); section sits before *About the dictionary*
+  per the H7574 placement.
 - **Sourced knowledge page** (24-10-2026, DeepSeek Flash `deepseek-flash`; grown since — 8 sections
   as of 30-10-2026): `PD_KNOWLEDGE.md` —
   8 sections, each carrying an evidence label (`observed` / `derived` / `inferred` / `reviewed`);

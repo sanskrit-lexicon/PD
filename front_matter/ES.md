@@ -17,7 +17,8 @@ Page numbers are the printed roman numerals. Text remains OCR: the two-column pa
 | 5 | THE ARTICLE — the 13-point scheme for a PD article (item 12: indication of compound formation; item 13: statistical information) | XII |
 | 6 | THE TECHNICAL ASPECTS OF A SANSKRIT HISTORICAL DICTIONARY | XXIII |
 
-Consumer note: section 5 is the locus for the compound rule used by [`PD_COMPOUND_RULE_17-10-2026.md`](https://github.com/gasyoun/Uprava/blob/main/papers/A68/PD_COMPOUND_RULE_17-10-2026.md). The OCR of pp. XII-XIII is interleaved; the scheme is retained verbatim under the page marker rather than silently reflowed.
+Consumer note: section 5 is the locus for the compound rule used by the A68 working note
+`PD_COMPOUND_RULE_17-10-2026.md` (paper working tree, not public). The OCR of pp. XII-XIII is interleaved; the scheme is retained verbatim under the page marker rather than silently reflowed.
 
 ## Page I (leaf 10)
 

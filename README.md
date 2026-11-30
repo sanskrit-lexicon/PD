@@ -34,7 +34,7 @@ human merges) and the rights layering ([`RIGHTS.md`](docs/RIGHTS.md)); `.gitigno
 the repo root (restored by 2fd9d7a, 31-10-2026, per the R7 escape hatch) and
 [`.pre-commit-config.yaml`](.github/.pre-commit-config.yaml) lives in `.github/`.
 
-_Created: 23-07-2026 · Last updated: 10-11-2026_
+_Created: 23-07-2026 · Last updated: 30-11-2026_
 
 ## Sources → Markdown
 

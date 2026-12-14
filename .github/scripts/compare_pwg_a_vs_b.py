@@ -7,6 +7,7 @@ Usage:
 """
 from __future__ import annotations
 
+import os
 import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -21,7 +22,10 @@ import pytesseract
 from PIL import Image
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-ROOT_PWG = Path(r"C:\Users\user\Documents\GitHub\PWG\prefaces")
+ROOT_PWG = Path(os.environ.get(
+    "PWG_PREFACES_DIR",
+    str(Path.home() / "Documents" / "GitHub" / "PWG" / "prefaces"),
+))
 SCANS = ROOT_PWG / "scans"
 OUT_DIR = REPO_ROOT / "docs" / "pwg_a_vs_b"
 TESS_LANG = "deu+eng+san"
@@ -337,7 +341,7 @@ def main() -> None:
     lines.append("### Reproduce")
     lines.append("")
     lines.append("```text")
-    lines.append("cd C:\\Users\\user\\Documents\\GitHub\\PD")
+    lines.append("cd <your PD clone>")
     lines.append("python .github/scripts/compare_pwg_a_vs_b.py")
     lines.append("```")
     lines.append("")

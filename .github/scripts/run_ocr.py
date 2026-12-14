@@ -57,12 +57,10 @@ IAST_TOKEN_MAP = {
     "Ace.": "Acc.",
     "ane,": "anc.",
     "ane.": "anc.",
-    "ani.": "ani.",
     "By.": "Bv.",
     "foaryt.": "baryt.",
     "«comin.": "comm.",
     "comin.": "comm.",
-    "AustroAs.": "AustroAs.",
     "AustroAs,": "AustroAs.",
     "aluCpd.": "alukCpd.",
     "aluCpd,": "alukCpd.",
@@ -805,7 +803,7 @@ def main() -> None:
             candidate = os.path.join(FRONT_MATTER_DIR, os.path.basename(pdf))
             if os.path.exists(candidate):
                 pdf = candidate
-        if not pdf.endswith(".pdf"):
+        if not pdf.lower().endswith(".pdf"):
             pdf = pdf + ".pdf"
         try:
             process_pdf(pdf, start_page=args.start_page, end_page=args.end_page)

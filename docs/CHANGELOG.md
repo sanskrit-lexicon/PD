@@ -22,6 +22,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   [`AGENTS.md`](AGENTS.md) (module-spread census, ops-monorepo path named as internal);
   `parse_pd_frontmatter.py` fixed in the same change so the ES.md link cannot regrow.
   Remaining outbound private links in this repo: **0**.
+- **Bughunt 14-12 LOW debt closed — L1–L3** (14-12-2026): `run_ocr.py --only` resolved
+  uppercase PDF names to a doubled `.pdf.pdf` and skipped them silently — the post-resolution
+  extension check was case-sensitive, now `.lower()` (verified `GA.PDF → front_matter/GA.PDF`,
+  lowercase/stem behavior unchanged); the three identity no-op correction rows deleted
+  (`"ani."→"ani."`, `"AustroAs."→"AustroAs."` in `run_ocr.py`, `\bAITKEN\b→AITKEN` in
+  `parse_pd_frontmatter.py`); the one-off bake-off probes lost their machine-pinned
+  `C:\Users\user\…` paths — defaults are now `~/Documents/GitHub/…` with `PWG_PREFACES_DIR` /
+  `PD_GH_BASE_DIR` env overrides. L4 + M1 stay report-only (spine-owned: the
+  github-spine changelog guards). Gates: `compileall` clean, `check_frontmatter_pack.py`
+  4/4 PASS.
 
 ### Added
 - **Nightly bug-hunt report — 0 HIGH, 2 MEDIUM, 4 LOW** (14-12-2026): full static sweep of

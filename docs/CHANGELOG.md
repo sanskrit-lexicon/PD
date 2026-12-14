@@ -1,4 +1,4 @@
-_Created: 31-07-2026 · Last updated: 30-11-2026_
+_Created: 31-07-2026 · Last updated: 14-12-2026_
 
 # Changelog
 
@@ -24,6 +24,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   Remaining outbound private links in this repo: **0**.
 
 ### Added
+- **Nightly bug-hunt report — 0 HIGH, 2 MEDIUM, 4 LOW** (14-12-2026): full static sweep of
+  `.github/scripts/` + `.github/workflows/` with live probes, landed at
+  [`BUGHUNT-FINDINGS-PD-14.12.2026.md`](../BUGHUNT-FINDINGS-PD-14.12.2026.md). Re-confirms
+  live that `changelog-lint.yml` still fails open (root-only changelog lookup vs this repo's
+  `docs/` changelog — spine fix still owed, see Changed 31-10-2026); newly reported: probe
+  files named `test_*.py` break pytest collection (0 test functions anywhere, 2 import
+  errors → red run), plus 4 LOW (uppercase `--only` PDF names resolve to a doubled
+  `.pdf.pdf` and skip silently, identity no-op correction rows in two scripts,
+  machine-pinned `C:\Users\user\…` paths in the one-off probes, space-less `##[1.2.3]`
+  headings invisible to the released-heading guard). No auto-fixes: no HIGH findings.
 - **`front_matter/AA.md` + `AA.tsv` — Additional Abbreviations (p. CXXVIII)** (10-11-2026,
   H7970): one-page collated transcription from the pinned IA vol. 1 scan (verified scan
   leaf 139 = `page/n139.jpg`), 37-entry structured table, manifest row + README coverage.

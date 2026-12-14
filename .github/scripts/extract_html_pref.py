@@ -1,6 +1,7 @@
 """Extract CDSL pref pages that are HTML text layers (not multi-scan toctrees)."""
 from __future__ import annotations
 
+import os
 import re
 import sys
 import html as htmllib
@@ -12,11 +13,15 @@ sys.stderr.reconfigure(encoding="utf-8")
 
 BASE = "https://sanskrit-lexicon.uni-koeln.de/scans/csldev/csldoc/build/dictionaries/prefaces"
 
+_GH_BASE = Path(os.environ.get(
+    "PD_GH_BASE_DIR",
+    str(Path.home() / "Documents" / "GitHub"),
+))
 CODES = {
-    "ap90": Path(r"C:\Users\user\Documents\GitHub\AP90\prefaces"),
-    "ae": Path(r"C:\Users\user\Documents\GitHub\prefaces_ae\prefaces"),
-    "ben": Path(r"C:\Users\user\Documents\GitHub\BEN\prefaces"),
-    "acc": Path(r"C:\Users\user\Documents\GitHub\ACC\prefaces"),
+    "ap90": _GH_BASE / "AP90" / "prefaces",
+    "ae": _GH_BASE / "prefaces_ae" / "prefaces",
+    "ben": _GH_BASE / "BEN" / "prefaces",
+    "acc": _GH_BASE / "ACC" / "prefaces",
 }
 
 

@@ -150,7 +150,7 @@ CORRECTIONS = [
     (r"\bitis\b", "it is"), (r"\bsiands\b", "stands"), (r"\bgrowih\b", "growth"),
     (r"\bofthe\b", "of the"), (r"\binits\b", "in it"), (r"\bvecables\b", "vocables"),
     (r"\bHstorical\b", "Historical"), (r"\bJanguage\b", "language"),
-    (r"\bAITKEN\b", "AITKEN"), (r"\bSonnENSEN\b", "SØRENSEN"),
+    (r"\bSonnENSEN\b", "SØRENSEN"),
     (r"\bsyniactical\b", "syntactical"), (r"\bexam ple\b", "example"),
     (r"\bctionaries\b", "dictionaries"), (r"\bBeryrey\b", "Benfey"),
     (r"\bTtihav\b", "Itihasa"), (r"\bArya\$\b", "AryaS."),

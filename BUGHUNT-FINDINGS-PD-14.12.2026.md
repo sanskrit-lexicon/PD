@@ -3,7 +3,7 @@
 _Nightly bug hunt, 2026-12-14 (MG ruling 26-09-2026: nightly, one repo, auto-fix HIGH)._
 _Scope: repo CODE — `.github/scripts/` (~2.5k lines Python), `.github/workflows/` (6 YAML), `.github/scripts/tests/`. Vendored copies, lockfiles, PDFs/OCR data giants skipped._
 _Method: full read of all 10 Python files + all 6 workflows, pattern sweep (secrets, swallowed errors, dead wiring, off-by-one), every finding re-verified with a live probe in this working tree._
-_Elapsed: ~15 min wall (12:47–13:02 +0300). Model: GLM-5.3-Flash (zai-coding-plan/glm-5.3-flash)._
+_Elapsed: ~7 min wall (hunt start ≈12:48, report live on main 12:55 +0300). Model: GLM-5.3-Flash (zai-coding-plan/glm-5.3-flash)._
 
 **Bottom line: 2 MEDIUM, 4 LOW, 0 HIGH. No auto-fixes fired (Phase 3 requires HIGH); no credential/infra findings → no GTD row minted.**
 
